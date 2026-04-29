@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do App</title>
+
+
+
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    
+    <link rel="stylesheet" href="css/style.css">
+   
+</head>
+<body>
+    <div class="container" id="app-container">
+      
+        <div class="row" id="upper-part">
+            <div class="col-12">
+                      
+             <div class="row" id="darkModeONFF">
+
+                    <div class="col text-end">
+
+                        <div class="form-check form-switch d-flex justify-content-end align-items-center">
+
+                            <input class="form-check-input" type="checkbox" id="darkModeSwitch">
+                            <label class="form-check-label mt-2" for="darkModeSwitch">Dark Mode</label>
+                            
+                        </div>
+                  </div>
+              </div>
+            </div>
+
+
+            <div class="col-12">
+
+                    <div class="row mb-1" id="header-container">
+
+                        <div class="col-4" id="tab-1">
+
+                        </div>
+
+                        <div class="col-4" id="tab-2">
+
+                        </div>
+
+                        <div class="col-4" id="tab-3">
+
+                        </div>
+                    </div>
+            </div>
+
+        </div>
+
+
+        <div class="row flex-column vh-100" id="lower-part">
+
+            <div class="col" id="notes" style="flex:12">
+                <p class="notestxt" id="notes-title">Notes</p>
+            </div>
+
+            <div class="col" id="notes-input" style="flex:1">
+
+                 <div class="row g-2 align-items-center mt-1">
+
+                        <div class="col-12 col-md-10">
+                            <input type="text"
+                                class="form-control"
+                                id="add-notes"
+                                placeholder="Enter your notes here">
+                        </div>
+
+                        <div class="col-12 col-md-2">
+                            <button class="btn btn-dark w-100" id="add-btn">
+                                Add
+                            </button>
+                        </div>
+                  </div>
+
+            </div>
+                    
+            
+        </div>
+
+    </div>
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>

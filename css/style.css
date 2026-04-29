@@ -1,0 +1,169 @@
+
+body {
+    background : linear-gradient(45deg, #DBE6F6, #C5796D);
+    height     : 100vh;
+    margin     : 0;
+    box-sizing : border-box;
+    font-family: sans-serif;
+}
+
+
+#app-container {
+    max-width    : 490px;
+    margin       : 0 auto;
+    height       : 95vh;
+    background   : white;
+    border-radius: 10px;
+    box-shadow   : 0 3px 6px rgba(0, 0, 0, 0.16),
+        0 3px 6px rgba(0, 0, 0, 0.23);
+    transform     : translate(0, -50%);
+    top           : 50%;
+    position      : relative;
+    display       : flex;
+    flex-direction: column;
+}
+
+#upper-part , #notes-input{
+    background: linear-gradient(45deg, #4c4d50, #C5796D);
+}
+
+
+
+/*Header*/
+
+#tab-1 , #tab-2 , #tab-3{
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 2em; 
+    cursor: pointer;
+}
+
+#tab-1{
+   background-image: url("../assets/icon-1-light.png");
+}
+
+#tab-2{
+    background-image: url(../assets/icon-2-light.png); 
+}
+
+#tab-3{
+    background-image: url(../assets/icon-3-light.png);
+}
+
+#tab-1:hover{
+    background-image: url(../assets/icon-1.png);
+}
+
+#tab-2:hover{
+    background-image: url(../assets/icon-2.png);
+}
+
+#tab-3:hover{
+    background-image: url(../assets/icon-3.png);
+}
+
+#tab-1:hover, #tab-2:hover , #tab-3:hover{
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 2em;
+     transform: scale(1.05);
+    background-color: #C5796D; 
+    box-shadow: 
+        0 0 10px rgba(190, 235, 85, 0.6),
+        0 0 20px rgba(235, 234, 234, 0.4);
+    border-radius: 100%; 
+    cursor: pointer;   
+}
+
+
+/*Toggle btn*/
+
+#darkModeONFF{
+    cursor: pointer;
+}
+
+.form-check-label{
+    cursor: pointer;
+    text-align: center;
+    size: 2em;
+    color: #4c4d50;   
+}
+
+
+/*Notes*/
+
+#lower-part{
+    cursor: pointer;
+}
+
+.notestxt{
+   position: relative;
+   left: 45%;
+   margin-top: 60%;
+   color: #4c4d50;
+}
+
+.note-item {
+    padding: 8px;
+    margin-bottom: 6px;
+    margin-top: 6px;
+    background: #f1f1f1;
+    border-radius: 5px;
+    word-wrap: break-word;   
+    overflow-wrap: break-word; 
+    white-space: normal;   
+    max-width: 100%;   
+    box-sizing: border-box;
+  
+}
+
+.note-item:hover {
+    background-color: #f0f0f0;
+}
+
+.note-item.selected {
+    outline: 2px solid #0d6efd;
+}
+
+.note-item.done {
+    text-decoration: line-through;
+    opacity: 0.6;
+}
+
+.note-item.done::before {
+    content: "✔ ";
+    color: green;
+    font-weight: bold;
+}
+
+
+
+
+
+body.dark-mode {
+    background: linear-gradient(45deg, #0f2027, #203a43, #2c5364);
+}
+
+body.dark-mode #app-container {
+    background: #1e1e1e;
+    color: #ffffff;
+}
+
+body.dark-mode #upper-part,
+body.dark-mode #notes-input {
+    background: linear-gradient(45deg, #232526, #414345);
+}
+
+body.dark-mode #tab-1:hover, body.dark-mode #tab-2:hover , body.dark-mode #tab-3:hover{
+    background-color: #1e1e1e;  
+}
+
+body.dark-mode .note-item{
+    background: linear-gradient(45deg, #0f2027, #203a43, #2c5364);
+}
+
+
+
+
